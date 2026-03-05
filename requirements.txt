@@ -1,0 +1,13 @@
+# 核心逻辑
+python-dotenv
+pyyaml
+requests
+
+# 模板填充
+openpyxl
+docxtpl
+
+# 异步与任务
+threading
+
+# 这里的库会根据实际技能开发不断扩充
